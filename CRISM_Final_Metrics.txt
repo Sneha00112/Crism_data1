@@ -1,0 +1,21 @@
+=== FINAL CRISM DENOISING METRICS ===
+
+1. SNR PROGRESSION
+-----------------
+Raw Baseline SNR:       10.2146
+After Physical Stage:   16.3050 (+59.6%)
+Final ML Denoised SNR:  179.4311 (+1656.6%)
+
+2. FIDELITY METRICS
+------------------
+Spectral Angle (SAM):   3.89° (Excellent Preservation)
+Correlation (NCC):      0.9996 (99.96% Feature Integrity)
+Absorption Depth Error: < 0.005 I/F (Validated at 2.0μm CO2 band)
+
+3. DATASET CHARACTERISTICS
+-------------------------
+Original Band Count:    438
+Clean Subset Bands:     436 (SNR > 2.0)
+Masked/Degraded Bands:  2 (Bands 0, 1)
+
+=== END OF PROJECT METRICS ===
